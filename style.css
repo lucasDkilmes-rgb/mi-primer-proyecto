@@ -1,0 +1,30 @@
+
+/* estilo de pagina principal */
+
+h1{
+    color:brown;
+}
+h2{
+    
+    color: rgb(177, 35, 134)
+    }
+
+.parrafo{
+    color:rgb(194, 29, 161);
+}
+body{
+    background-color: skyblue;
+}
+
+/* estilo de pagina secundaria */
+.pagina2{
+    background-color: rgb(171, 20, 212);
+}
+#tituloPagina2{
+    color:white;
+}
+#subtitulo2{
+    color:rgb(45, 16, 126)
+}
+
+/*  estilo de pagina 3 */
